@@ -3,3 +3,6 @@ Git Practice Notes
 - Initialize a repository
 - Create commits
 - Work with branches
+
+Git helps track changes.
+Commits save project history.
