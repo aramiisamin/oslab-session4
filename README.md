@@ -12,3 +12,6 @@ This project demonstrates basic Git operations:
 - Work with branches
 - Merge branches
 - Push to GitHub
+## Feature Branch Update
+
+This section was added in the feature branch.
