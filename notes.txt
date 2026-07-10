@@ -1,0 +1,5 @@
+Git Practice Notes
+
+- Initialize a repository
+- Create commits
+- Work with branches
